@@ -15,3 +15,4 @@ Control a Mac's cursor with an analog joystick and an Arduino-compatible UNO R3.
 | Project | Description | Built with |
 | --- | --- | --- |
 | [Joystick Mouse](Joystick-Mouse/README.md) | Use a joystick as a Mac mouse | UNO R3, Arduino C++, Python |
+| [Snake](SnakeArdiuno/README.md) | Play Snake on an 8×8 LED matrix with a joystick | UNO R3, MAX7219, Arduino C++ |
